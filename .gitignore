@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info
+.pytest_cache
+.ipynb_checkpoints
+
+thumbs.db
+.DS_Store
+.idea
+
+
+# Hybrid ASR checkpoinst and data
+hybrid_asr/checkpoints/
+data/
+*.pt
+*.flac
+*.ogg
+*.wav
